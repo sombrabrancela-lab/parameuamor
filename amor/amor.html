@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>♥TE AMO THAÍS♥</title>
+
+  <!-- CSS do Swiper -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css">
+
+  <!-- Fontes e Ícones -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&display=swap" rel="stylesheet">
+
+  <!-- Seu CSS -->
+  <link rel="stylesheet" href="estilo.css">
+
+  <!-- Estilo da tela de senha -->
+  <style>
+    /* Tela de bloqueio */
+    #telaSenha {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background-color: #000;
+      color: white;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-direction: column;
+      z-index: 9999;
+    }
+
+    .caixaSenha {
+      text-align: center;
+      background: rgba(255, 255, 255, 0.1);
+      padding: 30px;
+      border-radius: 15px;
+      backdrop-filter: blur(6px);
+    }
+
+    #senhaInput {
+      padding: 10px;
+      font-size: 16px;
+      border: none;
+      border-radius: 8px;
+      outline: none;
+      margin-top: 10px;
+    }
+
+    #telaSenha button {
+      margin-top: 15px;
+      padding: 10px 20px;
+      font-size: 16px;
+      background-color: #e66565;
+      border: none;
+      border-radius: 8px;
+      color: white;
+      cursor: pointer;
+    }
+
+    #mensagemErro {
+      color: #ff6b6b;
+      margin-top: 10px;
+    }
+
+    /* Imagens do carrossel */
+    .swiper {
+      width: 100%;
+      padding: 20px 0;
+    }
+
+    .swiper-slide img {
+      width: 100%;
+      height: 250px;
+      object-fit: cover;
+      border-radius: 10px;
+    }
+
+    @media (max-width: 600px) {
+      .swiper-slide img {
+        height: 180px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- 🔒 Tela de senha -->
+  <div id="telaSenha">
+    <div class="caixaSenha">
+      <h2>Digite a senha para continuar 💌</h2>
+      <input type="password" id="senhaInput" placeholder="Digite a senha">
+      <button onclick="verificarSenha()">Entrar</button>
+      <p id="mensagemErro"></p>
+    </div>
+  </div>
+  <audio id="musicaFundo" loop>
+  <source src="mp3.mp3" type="audio/mpeg">
+</audio>
+
+  <!-- Conteúdo principal -->
+  <header class="cabecalho">
+    <div class="logo">
+      <img src="Netflix.png" alt="" width="100">
+    </div>
+    <nav>
+      <a href="https://www.netflix.com/watch/81186234?trackId=284616272&tctx=0%2C0%2C2eeccdd4-920e-45ca-88d6-1356d4a8392f%2C2eeccdd4-920e-45ca-88d6-1356d4a8392f%7C%3DeyJwYWdlSWQiOiIwMDY4NWUxYy00MjE4LTQ3MzctYmNhNy1lYWFkMjNkNmU2YjUvMS8vbWV1IHNvZ3JvLzAvMCIsImxvY2FsU2VjdGlvbklkIjoiMiJ9%2C%2C%2C%2C%2C81186234%2CVideo%3A81186234%2C">♥nosso piimeiro filme♥</a>
+      <a href="https://www.netflix.com/browse">início</a>
+      <a href="https://www.netflix.com/browse/genre/83">série</a>
+      <a href="https://www.netflix.com/browse/genre/34399">filmes</a>
+      <a href="https://www.netflix.com/browse/my-list">minha lista</a>
+      <a href="https://www.netflix.com/games">jogos</a>
+      <a href="https://www.netflix.com/latest">bombando</a>
+      <a href="https://www.netflix.com/browse/original-audio">navegando por indioa</a>
+      
+
+    </nav>
+    
+  </header>
+
+  <section class="banner">
+    <div class="conteudo">
+      <p class="titulo">THAÍS & SÓCRATES</p>
+      <span>19 de agosto - 2 temporadas</span>
+      <span class="stars"></span>
+      <i class="fa-solid fa-star" style="color: #e66565;"></i>
+      <i class="fa-solid fa-star" style="color: #e66565;"></i>
+      <i class="fa-solid fa-star" style="color: #e66565;"></i>
+      <i class="fa-solid fa-star" style="color: #e66565;"></i>
+      <i class="fa-solid fa-star" style="color: #e66565;"></i>
+    </div>
+
+    <p class="descricao">
+      Um acaso que parecia insignificante se transformou em destino — dois caminhos que se encontraram e redesenharam a vida inteira. Desde aquele primeiro olhar, cada instante ao lado dela ganhou o encanto de uma cena cuidadosamente escrita, onde cada sorriso é trilha sonora e cada toque, roteiro. Eu, que jamais acreditei em milagres, descobri que o impossível tem nome, cheiro e a incrível capacidade de transformar os dias mais comuns nos capítulos mais inesquecíveis da minha história.
+    </p>
+
+    <div class="botoes">
+      <button><i class="fa-solid fa-play" style="color: #000000;"></i> continuar</button>
+      <button><i class="fa-solid fa-star" style="color: #000000;"></i> favorito</button>
+    </div>
+  </section>
+
+  <section class="momentos">
+    <h2>nossos melhores momentos</h2>
+    <div class="swiper">
+      <div class="swiper-wrapper">
+        <div class="swiper-slide"><img src="./1.jpg"></div>
+        <div class="swiper-slide"><img src="./2.jpg"></div>
+        <div class="swiper-slide"><img src="./3.jpg"></div>
+        <div class="swiper-slide"><img src="./4.jpg"></div>
+        <div class="swiper-slide"><img src="./5.jpg"></div>
+        <div class="swiper-slide"><img src="./6.jpg"></div>
+        <div class="swiper-slide"><img src="./7.jpg"></div>
+        <div class="swiper-slide"><img src="./8.jpg"></div>
+        <div class="swiper-slide"><img src="./9.jpg"></div>
+        <div class="swiper-slide"><img src="./10.jpg"></div>
+        <div class="swiper-slide"><img src="./11.jpg"></div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    2025 - de sócrates para thaís
+  </footer>
+
+  <!-- Scripts -->
+  <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+
+  <!-- Script da senha -->
+  <script>
+    function verificarSenha() {
+      const senhaCorreta = "amoreterno";
+      const entrada = document.getElementById("senhaInput").value;
+      const erro = document.getElementById("mensagemErro");
+      
+      if (entrada === senhaCorreta) {
+        document.getElementById("telaSenha").style.display = "none";
+        document.body.style.overflow = "auto";
+
+        const musica = document.getElementById("musicaFundo");
+  musica.volume = 0.2; // volume de 0.0 a 1.0
+  musica.play();
+      } else {
+        erro.textContent = "Senha incorreta 💔";
+      }
+    }
+
+    // Impede rolagem enquanto bloqueado
+    document.body.style.overflow = "hidden";
+  </script>
+
+  <!-- Swiper -->
+  <script>
+    const swiper = new Swiper('.swiper', {
+      loop: true,
+      
+      slidesPerView: 3,
+      spaceBetween: 10,
+      breakpoints: {
+        600: {
+          slidesPerView: 4,
+          spaceBetween: 15
+        },
+        900: {
+          slidesPerView: 5,
+          spaceBetween: 20
+        }
+      }
+    });
+  </script>
+</body>
+</html>
